@@ -177,92 +177,101 @@ if (document.readyState === 'loading') {
                     bg-[var(--btn-regular-bg)] dark:bg-[var(--primary)]
                     flex items-center justify-center"> 3 </div> </div> </button> </a> </div> <div class="expand-btn px-4 -mb-2" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;"> <button class="btn-plain rounded-lg w-full h-9" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;"> <div class="text-[var(--primary)] flex items-center justify-center gap-2 -translate-x-2" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;"> <svg width="1em" height="1em" class="text-[1.75rem]" data-astro-cid-ucso7hve="true" data-icon="material-symbols:more-horiz">   <symbol id="ai:material-symbols:more-horiz" viewBox="0 0 24 24"><path fill="currentColor" d="M6 14q-.825 0-1.412-.587T4 12t.588-1.412T6 10t1.413.588T8 12t-.587 1.413T6 14m6 0q-.825 0-1.412-.587T10 12t.588-1.412T12 10t1.413.588T14 12t-.587 1.413T12 14m6 0q-.825 0-1.412-.587T16 12t.588-1.412T18 10t1.413.588T20 12t-.587 1.413T18 14"/></symbol><use href="#ai:material-symbols:more-horiz"></use>  </svg> More </div> </button> </div> </widget-layout>  <script type="module">class d extends HTMLElement{constructor(){if(super(),this.dataset.isCollapsed!=="true")return;const e=this.dataset.id,t=this.querySelector(".expand-btn"),s=this.querySelector(`#${e}`);t.addEventListener("click",()=>{s.classList.remove("collapsed"),t.classList.add("hidden")})}}customElements.get("widget-layout")||customElements.define("widget-layout",d);</script> <widget-layout data-id="tags" data-is-collapsed="false" class="pb-4 card-base onload-animation" style="animation-delay: 200ms; --collapsedHeight: 7.5rem;" data-astro-cid-ucso7hve="true"> <div class="font-bold transition text-lg text-neutral-900 dark:text-neutral-100 relative ml-8 mt-4 mb-2
         before:w-1 before:h-4 before:rounded-md before:bg-[var(--primary)]
-        before:absolute before:left-[-16px] before:top-[5.5px]" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;">Tags</div> <div id="tags" class="collapse-wrapper px-4 overflow-hidden" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;">  <div class="flex gap-2 flex-wrap"> <a href="/archive/?tag=Chinese" aria-label="View all posts with the Chinese tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Chinese </a><a href="/archive/?tag=Forensics" aria-label="View all posts with the Forensics tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Forensics </a><a href="/archive/?tag=HTB" aria-label="View all posts with the HTB tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  HTB </a><a href="/archive/?tag=Life" aria-label="View all posts with the Life tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Life </a><a href="/archive/?tag=NTU" aria-label="View all posts with the NTU tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  NTU </a><a href="/archive/?tag=Others" aria-label="View all posts with the Others tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Others </a><a href="/archive/?tag=Reverse" aria-label="View all posts with the Reverse tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Reverse </a><a href="/archive/?tag=Unity" aria-label="View all posts with the Unity tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Unity </a><a href="/archive/?tag=Write-up" aria-label="View all posts with the Write-up tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Write-up </a> </div>  </div>  </widget-layout>   </div> <div id="sidebar-sticky" class="transition-all duration-700 flex flex-col w-full gap-4 top-4 sticky top-4">  </div> </div> <main id="swup-container" class="transition-swup-fade col-span-2 lg:col-span-1 overflow-hidden"> <div id="content-wrapper" class="onload-animation"> <!-- the overflow-hidden here prevent long text break the layout--> <!-- make id different from windows.swup global property -->  <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32"> <div class="card-base z-10 px-9 py-6 relative w-full "> <div data-pagefind-body class="prose dark:prose-invert prose-base !max-w-none custom-md mt-2"> <!--<div class="prose dark:prose-invert max-w-none custom-md">--> <!--<div class="max-w-none custom-md">-->  <section><h1 id="about">About<a class="anchor" href="#about"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h1><p>嗨，我是 Flydragon，臺大資工系學生，目前在 TRAPA Security 實習。平常研究軟體漏洞，也和 CakeisTheFake 的朋友一起打 CTF，目標是成為駭客！</p><p>除了找 bug，我也喜歡做遊戲。你可以在 Steam 上玩到我做的<a href="https://store.steampowered.com/app/2446190/_Adventure_of_Roger/">《晨晨力量人 Adventure of Roger》</a>。</p><p><strong>Email</strong> <code>justinlin950612@gmail.com</code>　<strong>Discord</strong> <code>flydragonw</code></p><section><h2 id="selected-highlights精選經歷">Selected Highlights｜精選經歷<a class="anchor" href="#selected-highlights精選經歷"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
-<li>在東京 <a href="https://codeblue.jp/en/program/time-table/day2-t2-02-out-of-line/">CODE BLUE 2026 U25</a> 分享 LINE 漏洞研究。</li>
-<li>在 <a href="https://hitcon.org/2026/CMT/zh-TW/agenda/a161f270-6866-4d5e-9959-444a6a1ba160/">HITCON 2026</a> 和 <a href="https://www.youtube.com/watch?v=lGNeDEwpjtw">SITCON 2026</a> 的 R0 演講。</li>
-<li>和竹狐一起拿下 <a href="/posts/hitconctf_2025/">HITCON CTF 2025 決賽冠軍</a> 🥇</li>
-<li>研究 Roundcube（<code>CVE-2026-35541</code>）和 Joomla（<code>CVE-2025-54476</code>）的漏洞。</li>
-<li>擔任臺大資工<a href="https://www.csie.ntu.edu.tw/~hchsiao/courses/ppc26.html">「資訊安全原理與實務」</a> 的 Lead TA。</li>
-</ul></section><section><h2 id="vulnerability-research漏洞研究">Vulnerability Research｜漏洞研究<a class="anchor" href="#vulnerability-research漏洞研究"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
-<li>2026 <strong>LINE</strong> · 在 HITCON 和 CODE BLUE 發表 <a href="https://codeblue.jp/en/program/time-table/day2-t2-02-out-of-line/">Out of LINE</a>。</li>
-<li>2026 <strong>Roundcube</strong> · 透過 HackerOne 通報漏洞（<code>CVE-2026-35541</code>）。</li>
-<li>2026 <strong>Whatnot、OPPO</strong> · 透過 HackerOne 通報漏洞。</li>
-<li>2025 <strong>Joomla</strong> · XSS filter bypass（<code>CVE-2025-54476</code>），獲 AIS3 最佳專題。</li>
-<li>2024 <strong>HITCON ZeroDay</strong> · 通報 40 個以上的漏洞，年度排名第 6。</li>
-</ul></section><section><h2 id="speaking演講經歷">Speaking｜演講經歷<a class="anchor" href="#speaking演講經歷"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="研討會與社群">研討會與社群<a class="anchor" href="#研討會與社群"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2026 <a href="https://codeblue.jp/en/program/time-table/day2-t2-02-out-of-line/">CODE BLUE U25</a>（東京） · Out of LINE: QR Code to Wormable RCE in LINE Client</li>
-<li>2026 <a href="https://hitcon.org/2026/CMT/zh-TW/agenda/a161f270-6866-4d5e-9959-444a6a1ba160/">HITCON R0</a> · Out of LINE：一張 QR Code 盜走全球手機</li>
-<li>2026 <a href="https://coscup.org/2026/session/SQ9NNS/">COSCUP × HITCON 世界咖啡館</a> · AI 時代的開源安全：台灣社群可以怎麼一起補位？（「學生與社群參與者」桌長）</li>
-<li>2026 <a href="https://ais3.org/Home/Course">AIS3</a> · 校友分享</li>
-<li>2026 <a href="https://www.youtube.com/watch?v=lGNeDEwpjtw">SITCON R0</a> · 一封 Email 盜走全校帳號：從 N-day 開始的漏洞研究（<a href="/posts/sitcon_2026/">講者心得</a>）</li>
-<li>2024 SecurityFocusOnline · 程式安全（6 月、12 月）</li>
-<li>2024 SCINT · CVE 漏洞實作工作坊</li>
-<li>2024 Taiwan Holy Young · Pwn</li>
-<li>2023 CISCON × LoTuX · 合作議程講者</li>
-<li>2023 Taiwan Holy Young · 逆向工程</li>
-</ul></section><section><h3 id="校園與課程">校園與課程<a class="anchor" href="#校園與課程"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2026 <a href="https://sites.google.com/gapps.ntnu.edu.tw/neokent/teaching/2026fall-advanced-information-security-practices-for-industries">臺師大「高等資安攻防演練」</a> · Malware Analysis</li>
+        before:absolute before:left-[-16px] before:top-[5.5px]" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;">Tags</div> <div id="tags" class="collapse-wrapper px-4 overflow-hidden" data-astro-cid-ucso7hve style="--collapsedHeight: 7.5rem;">  <div class="flex gap-2 flex-wrap"> <a href="/archive/?tag=Chinese" aria-label="View all posts with the Chinese tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Chinese </a><a href="/archive/?tag=Forensics" aria-label="View all posts with the Forensics tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Forensics </a><a href="/archive/?tag=HTB" aria-label="View all posts with the HTB tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  HTB </a><a href="/archive/?tag=Life" aria-label="View all posts with the Life tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Life </a><a href="/archive/?tag=NTU" aria-label="View all posts with the NTU tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  NTU </a><a href="/archive/?tag=Others" aria-label="View all posts with the Others tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Others </a><a href="/archive/?tag=Reverse" aria-label="View all posts with the Reverse tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Reverse </a><a href="/archive/?tag=Unity" aria-label="View all posts with the Unity tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Unity </a><a href="/archive/?tag=Write-up" aria-label="View all posts with the Write-up tag" class="btn-regular h-8 text-sm px-3 rounded-lg">  Write-up </a> </div>  </div>  </widget-layout>   </div> <div id="sidebar-sticky" class="transition-all duration-700 flex flex-col w-full gap-4 top-4 sticky top-4">  </div> </div> <main id="swup-container" class="transition-swup-fade col-span-2 lg:col-span-1 overflow-hidden"> <div id="content-wrapper" class="onload-animation"> <!-- the overflow-hidden here prevent long text break the layout--> <!-- make id different from windows.swup global property -->  <div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative min-h-32"> <div class="card-base z-10 px-9 py-6 relative w-full "> <div data-pagefind-body class="prose dark:prose-invert prose-base !max-w-none custom-md mt-2"> <!--<div class="prose dark:prose-invert max-w-none custom-md">--> <!--<div class="max-w-none custom-md">-->  <section><h1 id="about">About<a class="anchor" href="#about"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h1><p>我是一個對資訊安全有興趣的大學生，主要在 CakeisTheFake 戰隊打 CTF<br>
+也喜歡開發遊戲和參與社群，<a href="https://store.steampowered.com/app/2446190/_Adventure_of_Roger/">晨晨力量人 Adventure of Roger</a> 是我的作品<br>
+目前在 TRAPA Security 實習，目標是成為駭客！</p><section><h2 id="contact">Contact<a class="anchor" href="#contact"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
+<li>Email: <code>justinlin950612@gmail.com</code></li>
+<li>Discord: <code>flydragonw</code></li>
+</ul></section><section><h2 id="資訊安全經歷">資訊安全經歷<a class="anchor" href="#資訊安全經歷"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="ctf">CTF<a class="anchor" href="#ctf"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2026 AEGIS 神盾盃國際邀請賽 初賽 @CakeisTheFake | rk.5（晉級決賽）</li>
+<li>2026 <a href="https://www.wdasec.gov.tw/News_Content.aspx?n=4189469C16B9FCD8&#x26;s=BCD43163B2597245&#x26;sms=B5C3C25D4B934F97">第 56 屆全國技能競賽・網路安全</a> | rk.5</li>
+<li>2026 第二屆 Hack the Tainan 紅藍軍攻防資安競賽</li>
+<li>2026 技能競賽網路安全職類北區賽 w/hikari | rk.2 🥈</li>
+<li>2026 AIS3 EOF Final @15位密碼成為資安長 | rk.2 🥈</li>
+<li>2025 AEGIS 神盾盃 決賽 @CakeisTheFake | rk.2 🥈</li>
+<li>2025 AEGIS 神盾盃 初賽 @CakeisTheFake | rk.3 🥉</li>
+<li>2025 HITCON CTF Final @竹狐 | rk.1 🥇</li>
+<li>2025 HITCON CTF Qual @竹狐 | rk.1 🥇 (TW) / rk.13 (Global)</li>
+<li>2025 技能競賽網路安全職類全國賽 w/hikari | rk.4</li>
+<li>2025 技能競賽網路安全職類北區賽 w/hikari | rk.2 🥈</li>
+<li>2025 AIS3 EOF Final @CakeisTheFake | 炸彈超人獎</li>
+<li>2025 AIS3 EOF Final @CakeisTheFake | rk.2 🥈</li>
+<li>2024 CGGC Qual @CakeisTheFake | rk.11</li>
+<li>2024 AEGIS 神盾盃 初賽 @StarburstKiwawa | rk.1 🥇</li>
+<li>2024 AIS3 pre-exam (solo) | rk.53</li>
+<li>2024 離島盃資安競賽 高中組 (solo) | rk.2 🥈</li>
+<li>2023 Hackappatoi CTF ‘23 @CakeisTheFake | rk.12</li>
+<li>2023 CGGC Qual @CakeisTheFake | rk.9</li>
+<li>2023 資安技能金盾獎 國高中組 @I4ms0w3ek | rk.3 🥉</li>
+<li>2023 T 貓盃全國資安基礎實務能力競賽 高中組 (solo) | rk.3 🥉</li>
+<li>2023 Cyber Offensive and Defensive Exercise 跨國攻防演練 @STD2 | rk.3 🥉</li>
+<li>2023 AIS3 EOF Final @StarburstKiwawa | 一級玩家獎</li>
+<li>2023 AIS3 EOF Final @StarburstKiwawa | rk.11</li>
+<li>2022 資安技能金盾獎 國高中組 @I4ms0w3ek | rk.1 🥇</li>
+</ul></section><section><h3 id="講者經驗">講者經驗<a class="anchor" href="#講者經驗"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2026 <a href="https://codeblue.jp/en/program/time-table/day2-t2-02-out-of-line/">Out of LINE: QR Code to Wormable RCE in LINE Client</a> @ CODE BLUE U25（東京）</li>
+<li>2026 <a href="https://sites.google.com/gapps.ntnu.edu.tw/neokent/teaching/2026fall-advanced-information-security-practices-for-industries">Malware Analysis</a> @ 臺師大「高等資安攻防演練」</li>
+<li>2026 <a href="https://hitcon.org/2026/CMT/zh-TW/agenda/a161f270-6866-4d5e-9959-444a6a1ba160/">Out of LINE：一張 QR Code 盜走全球手機</a> @ HITCON R0</li>
+<li>2026 <a href="https://coscup.org/2026/session/SQ9NNS/">AI 時代的開源安全：台灣社群可以怎麼一起補位？</a> @ COSCUP × HITCON 世界咖啡館「學生與社群參與者」桌長</li>
+<li>2026 <a href="https://ais3.org/Home/Course">AIS3 校友分享</a></li>
+<li>2026 <a href="https://www.youtube.com/watch?v=lGNeDEwpjtw">一封 Email 盜走全校帳號：從 N-day 開始的漏洞研究</a> @ SITCON R0</li>
 <li>2025 潛藏在你身邊的惡意 Bad USB &#x26; Wi-Fi Evil Twin</li>
-<li>2024 延平高中 · EternalBlue Reproduction</li>
-<li>2023、2024 高雄資訊社團聯盟 · 資訊安全</li>
-<li>2023 鳳山高中電資社 · Unity、C++</li>
-<li>2023 公益程式班</li>
-</ul></section></section><section><h2 id="experience工作與教學經歷">Experience｜工作與教學經歷<a class="anchor" href="#experience工作與教學經歷"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="trapa-security">TRAPA Security<a class="anchor" href="#trapa-security"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2025、2026 Research Team 實習生</li>
-<li>2024 Development Team 實習生</li>
+<li>2024 SecurityFocusOnline-12月場 程式安全</li>
+<li>2024 SCINT CVE 漏洞實作工作坊</li>
+<li>2024 延平高中 EternalBlue Reproduction</li>
+<li>2024 高雄資訊社團聯盟 資訊安全</li>
+<li>2024 Taiwan Holy Young Pwn</li>
+<li>2024 SecurityFocusOnline-6月場 程式安全</li>
+<li>2023 CISCON x LoTuX 合作議程講者</li>
+<li>2023 高雄資訊社團聯盟 資訊安全</li>
+<li>2023 Taiwan Holy Young 逆向工程</li>
 </ul></section><section><h3 id="助教經驗">助教經驗<a class="anchor" href="#助教經驗"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2026 臺大資工<a href="https://www.csie.ntu.edu.tw/~hchsiao/courses/ppc26.html">「資訊安全原理與實務」</a> · Lead TA</li>
+<li>2026 臺大資工 <a href="https://www.csie.ntu.edu.tw/~hchsiao/courses/ppc26.html">資訊安全原理與實務</a> Lead TA</li>
 <li>2026 AIS3 Junior 助教</li>
 <li>2026 AIS3 新型態資安實務暑期課程助教</li>
-</ul></section></section><section><h2 id="competitions競賽成績">Competitions｜競賽成績<a class="anchor" href="#competitions競賽成績"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="ctf-與攻防競賽">CTF 與攻防競賽<a class="anchor" href="#ctf-與攻防競賽"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2026 AEGIS 神盾盃國際邀請賽 @CakeisTheFake · 初賽第 5 名，晉級決賽</li>
-<li>2026 第二屆 Hack the Tainan 紅藍軍攻防資安競賽</li>
-<li>2026 AIS3 EOF Final @15位密碼成為資安長 · 第 2 名 🥈</li>
-<li>2025 <a href="/posts/aegis_2025/">AEGIS 神盾盃</a> @CakeisTheFake · 決賽第 2 名 🥈、初賽第 3 名 🥉</li>
-<li>2025 <a href="/posts/hitconctf_2025/">HITCON CTF</a> @竹狐 · 決賽冠軍 🥇，初賽臺灣第 1 名、全球第 13 名</li>
-<li>2025 AIS3 EOF Final @CakeisTheFake · 第 2 名 🥈、炸彈超人獎</li>
-<li>2024 CGGC 初賽 @CakeisTheFake · 第 11 名</li>
-<li>2024 AEGIS 神盾盃初賽 @StarburstKiwawa · 冠軍 🥇</li>
-<li>2024 AIS3 pre-exam（個人） · 第 53 名</li>
-<li>2024 離島盃資安競賽高中組（個人） · 第 2 名 🥈</li>
-<li>2023 Hackappatoi CTF ‘23 @CakeisTheFake · 第 12 名</li>
-<li>2023 CGGC 初賽 @CakeisTheFake · 第 9 名</li>
-<li>2023 資安技能金盾獎國高中組 @I4ms0w3ek · 第 3 名 🥉</li>
-<li>2023 T 貓盃全國資安基礎實務能力競賽高中組（個人） · 第 3 名 🥉</li>
-<li>2023 Cyber Offensive and Defensive Exercise 跨國攻防演練 @STD2 · 第 3 名 🥉</li>
-<li>2023 AIS3 EOF Final @StarburstKiwawa · 第 11 名、一級玩家獎</li>
-<li>2022 資安技能金盾獎國高中組 @I4ms0w3ek · 冠軍 🥇</li>
-</ul></section><section><h3 id="技能競賽網路安全職類">技能競賽・網路安全職類<a class="anchor" href="#技能競賽網路安全職類"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2026 <a href="https://www.wdasec.gov.tw/News_Content.aspx?n=4189469C16B9FCD8&#x26;s=BCD43163B2597245&#x26;sms=B5C3C25D4B934F97">第 56 屆全國技能競賽</a> · 全國賽第 5 名，北區賽與 hikari 拿下第 2 名 🥈</li>
-<li>2025 與 hikari 組隊 · 全國賽第 4 名，北區賽第 2 名 🥈</li>
-</ul></section><section><h3 id="演算法競賽">演算法競賽<a class="anchor" href="#演算法競賽"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2024 YTP · 進入實作階段</li>
-<li>2023 YTP · 進入決賽</li>
-<li>2023 學科能力競賽 · 複賽佳作</li>
-</ul></section></section><section><h2 id="community社群貢獻">Community｜社群貢獻<a class="anchor" href="#community社群貢獻"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
+</ul></section><section><h3 id="其他">其他<a class="anchor" href="#其他"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2026 Hackerone 通報 Whatnot 漏洞</li>
+<li>2026 Hackerone 通報 OPPO 漏洞</li>
+<li>2026 Hackerone 通報 Roundcube 漏洞（CVE-2026-35541）</li>
+<li>2026 TRAPA Security Research Team 實習生</li>
 <li>2025 HITCON CyberRange 出題者</li>
-<li>2025 電商網路攻防演練學研攻擊手</li>
-<li>2024 資安院網路攻防演練學研攻擊手</li>
-<li>2024 THJCC CTF Winter、THJCC CTF Reverse 出題者</li>
-<li>2023 LoTuX CTF 創辦人</li>
-<li>2023 鳳山高中電資社社長</li>
-<li>2023 行政院網路攻防演練學研攻擊手</li>
-</ul></section><section><h2 id="projects開發作品">Projects｜開發作品<a class="anchor" href="#projects開發作品"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="遊戲">遊戲<a class="anchor" href="#遊戲"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2023 <a href="https://store.steampowered.com/app/2446190/_Adventure_of_Roger/">晨晨力量人 Adventure of Roger</a> · Steam</li>
-<li>2022 A SUCK GAME · Google Play</li>
-<li>2021 A COOL GAME · Google Play</li>
-</ul></section><section><h3 id="其他專案">其他專案<a class="anchor" href="#其他專案"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
-<li>2025 DeGrid · 免費的去中心化網格交易解決方案</li>
-<li>2024、2025 HITCON CyberRange 決賽 3D 動畫</li>
-<li>2023 AIS3 釣魚連結偵測 Discord Bot</li>
-<li>2023 第六分區科展優等</li>
-</ul></section></section><section><h2 id="education--programs學習與研習">Education &#x26; Programs｜學習與研習<a class="anchor" href="#education--programs學習與研習"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
-<li>國立臺灣大學資訊工程學系 · 在學中</li>
-<li>2026 通過 Global Cybersecurity Camp 2027（GCC）甄選</li>
+<li>2025 AIS3 最佳專題（CVE-2025-54476 Joomla XSS filter bypass）</li>
+<li>2025 TRAPA Security Research Team 實習生</li>
+<li>2024 TRAPA Security Development Team 實習生</li>
+<li>2024 THJCC CTF Winter 出題者</li>
+<li>2024 THJCC CTF Reverse 出題者</li>
+<li>2024 HITCON Zeroday 通報 40 個以上漏洞 （該年排行第六）</li>
+<li>2022 AIS3 Junior 最佳專題 (Spring4shell 漏洞重現)</li>
+</ul></section></section><section><h2 id="海外研習">海外研習<a class="anchor" href="#海外研習"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
 <li>2026 BMoE Bootcamp @ UC Berkeley</li>
-<li>AIS3 好厲駭 · 第 7、8 屆</li>
-<li>2022 AIS3 Junior 最佳專題（Spring4Shell 漏洞重現）</li>
-<li>程式能力檢定 · APCS 4/3、CPE 進階級</li>
+</ul></section><section><h2 id="開發經歷">開發經歷<a class="anchor" href="#開發經歷"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="專案製作">專案製作<a class="anchor" href="#專案製作"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2025 HITCON CyberRange 決賽3D動畫</li>
+<li>2024 HITCON CyberRange 決賽3D動畫</li>
+<li>2023 AIS3 釣魚連結偵測 Discord bot</li>
+<li>2023 第六分區科展優等</li>
+</ul></section><section><h3 id="遊戲作品">遊戲作品<a class="anchor" href="#遊戲作品"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2023 晨晨力量人 Adventure of Roger @Steam</li>
+<li>2022 A SUCK GAME @PlayStore</li>
+<li>2021 A COOL GAME @PlayStore</li>
+</ul></section><section><h3 id="講者經驗-1">講者經驗<a class="anchor" href="#講者經驗-1"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2023 鳳山高中電資社 Unity 教學</li>
+</ul></section></section><section><h2 id="演算法">演算法<a class="anchor" href="#演算法"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><section><h3 id="證照檢定">證照檢定<a class="anchor" href="#證照檢定"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>APCS 4/3</li>
+<li>CPE 進階級</li>
+</ul></section><section><h3 id="競賽成績">競賽成績<a class="anchor" href="#競賽成績"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2024 YTP 進入實作階段</li>
+<li>2023 YTP 進入決賽</li>
+<li>2023 學科能力競賽 複賽佳作</li>
+</ul></section><section><h3 id="講者經驗-2">講者經驗<a class="anchor" href="#講者經驗-2"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h3><ul>
+<li>2023 鳳山高中電資社 C++</li>
+<li>2023 公益程式班</li>
+</ul></section></section><section><h2 id="社群貢獻">社群貢獻<a class="anchor" href="#社群貢獻"><span class="anchor-icon" data-pagefind-ignore="">#</span></a></h2><ul>
+<li>2025 DeGrid 免費的去中心化網格交易解決方案</li>
+<li>2025 電商網路攻防演練 學研攻擊手</li>
+<li>2024 資安院網路攻防演練 學研攻擊手</li>
+<li>2023 LoTuX CTF 創辦人</li>
+<li>2023 鳳山高中電資社 社長</li>
+<li>2023 行政院網路攻防演練 學研攻擊手</li>
 </ul></section></section>  </div> <script type="module">document.addEventListener("click",function(s){const t=s.target;if(t&&t.classList.contains("copy-btn")){const c=t.closest("pre")?.querySelector("code"),i=Array.from(c?.querySelectorAll(".code:not(summary *)")??[]).map(e=>e.textContent).map(e=>e===`
 `?"":e).join(`
 `);navigator.clipboard.writeText(i);const o=t.getAttribute("data-timeout-id");o&&clearTimeout(parseInt(o)),t.classList.add("success");const n=setTimeout(()=>{t.classList.remove("success")},1e3);t.setAttribute("data-timeout-id",n.toString())}});</script> </div> </div>  <div class="footer col-span-2 onload-animation hidden lg:block"> <!--<div class="border-t border-[var(&#45;&#45;primary)] mx-16 border-dashed py-8 max-w-[var(&#45;&#45;page-width)] flex flex-col items-center justify-center px-6">--><!--<<div class="transition border-t border-black/10 dark:border-white/15 my-10 border-dashed mx-32"></div>--><br> <!--<div class="transition bg-[oklch(92%_0.01_var(&#45;&#45;hue))] dark:bg-black rounded-2xl py-8 mt-4 mb-8 flex flex-col items-center justify-center px-6">--> <div class="transition border-dashed border-[oklch(85%_0.01_var(--hue))] dark:border-white/15 rounded-2xl mb-12 flex flex-col items-center justify-center px-6"> <div class="transition text-50 text-sm text-center">
