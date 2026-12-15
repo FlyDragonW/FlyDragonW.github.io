@@ -1815,39 +1815,6 @@ https://github.com/BloodHoundAD/SharpHound/releases/tag/v2.3.3&lt;/p&gt;
 &lt;img src=&quot;5.png&quot; alt=&quot;img&quot; /&gt;&lt;/p&gt;
 &lt;h2&gt;後記&lt;/h2&gt;
 &lt;p&gt;這台我分兩天才打完，確定是 Easy 嗎 Orz&lt;/p&gt;
-</content:encoded></item><item><title>[HTB] Jerry Walkthrough</title><link>https://flydragonw.github.io/posts/htb_jerry/</link><guid isPermaLink="true">https://flydragonw.github.io/posts/htb_jerry/</guid><description>Jerry Write-up w/o Metasploit</description><pubDate>Mon, 15 Apr 2024 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img src=&quot;https://visitor-badge.laobi.icu/badge?page_id=flydragon.blog.htb_jerry&amp;amp;left_color=%232b3645&amp;amp;right_color=%2364a2e8&quot; alt=&quot;visitor badge&quot; /&gt;&lt;/p&gt;
-&lt;h2&gt;前言&lt;/h2&gt;
-&lt;p&gt;這台是 Hack The Box 的 Jerry，難度是 Easy&lt;/p&gt;
-&lt;p&gt;使用到的技巧：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;WAR webshell&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;Attacker: &lt;code&gt;10.10.16.2&lt;/code&gt;&lt;br /&gt;
-Target: &lt;code&gt;10.10.10.95&lt;/code&gt;&lt;/p&gt;
-&lt;h2&gt;Recon&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;nmap&lt;/li&gt;
-&lt;/ol&gt;
-&lt;pre&gt;&lt;code&gt;sudo nmap -sV -sC 10.10.10.95
-&lt;/code&gt;&lt;/pre&gt;
-&lt;pre&gt;&lt;code&gt;PORT     STATE SERVICE VERSION
-8080/tcp open  http    Apache Tomcat/Coyote JSP engine 1.1
-|_http-title: Apache Tomcat/7.0.88
-|_http-favicon: Apache Tomcat
-|_http-server-header: Apache-Coyote/1.1
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;Tomcat 開在 8080&lt;/p&gt;
-&lt;h2&gt;Exploit&lt;/h2&gt;
-&lt;p&gt;選 Manager App 會要你登入
-&lt;img src=&quot;1.png&quot; alt=&quot;img&quot; /&gt;&lt;br /&gt;
-Cancel 掉之後會有一組 credential 可以用&lt;br /&gt;
-tomcat/s3cret&lt;/p&gt;
-&lt;p&gt;用這個工具產 war webshell&lt;br /&gt;
-https://github.com/p0dalirius/Tomcat-webshell-application&lt;/p&gt;
-&lt;p&gt;再回到 Manager App 頁面 Deploy 這個 war file&lt;/p&gt;
-&lt;p&gt;直接拿到 system 了，就很矇&lt;br /&gt;
-&lt;img src=&quot;2.png&quot; alt=&quot;img&quot; /&gt;&lt;/p&gt;
-&lt;p&gt;接下來可以用 &lt;code&gt;console.py&lt;/code&gt; 彈 rev-shell&lt;/p&gt;
 </content:encoded></item><item><title>[HTB] Bounty Walkthrough</title><link>https://flydragonw.github.io/posts/htb_bounty/</link><guid isPermaLink="true">https://flydragonw.github.io/posts/htb_bounty/</guid><description>Bounty Write-up w/o Metasploit</description><pubDate>Mon, 15 Apr 2024 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img src=&quot;https://visitor-badge.laobi.icu/badge?page_id=flydragon.blog.htb_bounty&amp;amp;left_color=%232b3645&amp;amp;right_color=%2364a2e8&quot; alt=&quot;visitor badge&quot; /&gt;&lt;/p&gt;
 &lt;h2&gt;前言&lt;/h2&gt;
 &lt;p&gt;這台是 Hack The Box 的 Bounty，難度是 Easy&lt;/p&gt;
@@ -1923,6 +1890,39 @@ SeIncreaseWorkingSetPrivilege Increase a process working set            Disabled
 &lt;p&gt;&lt;img src=&quot;3.png&quot; alt=&quot;img&quot; /&gt;&lt;/p&gt;
 &lt;p&gt;收到 system shell&lt;/p&gt;
 &lt;p&gt;&lt;img src=&quot;4.png&quot; alt=&quot;img&quot; /&gt;&lt;/p&gt;
+</content:encoded></item><item><title>[HTB] Jerry Walkthrough</title><link>https://flydragonw.github.io/posts/htb_jerry/</link><guid isPermaLink="true">https://flydragonw.github.io/posts/htb_jerry/</guid><description>Jerry Write-up w/o Metasploit</description><pubDate>Mon, 15 Apr 2024 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img src=&quot;https://visitor-badge.laobi.icu/badge?page_id=flydragon.blog.htb_jerry&amp;amp;left_color=%232b3645&amp;amp;right_color=%2364a2e8&quot; alt=&quot;visitor badge&quot; /&gt;&lt;/p&gt;
+&lt;h2&gt;前言&lt;/h2&gt;
+&lt;p&gt;這台是 Hack The Box 的 Jerry，難度是 Easy&lt;/p&gt;
+&lt;p&gt;使用到的技巧：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;WAR webshell&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Attacker: &lt;code&gt;10.10.16.2&lt;/code&gt;&lt;br /&gt;
+Target: &lt;code&gt;10.10.10.95&lt;/code&gt;&lt;/p&gt;
+&lt;h2&gt;Recon&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;nmap&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre&gt;&lt;code&gt;sudo nmap -sV -sC 10.10.10.95
+&lt;/code&gt;&lt;/pre&gt;
+&lt;pre&gt;&lt;code&gt;PORT     STATE SERVICE VERSION
+8080/tcp open  http    Apache Tomcat/Coyote JSP engine 1.1
+|_http-title: Apache Tomcat/7.0.88
+|_http-favicon: Apache Tomcat
+|_http-server-header: Apache-Coyote/1.1
+&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Tomcat 開在 8080&lt;/p&gt;
+&lt;h2&gt;Exploit&lt;/h2&gt;
+&lt;p&gt;選 Manager App 會要你登入
+&lt;img src=&quot;1.png&quot; alt=&quot;img&quot; /&gt;&lt;br /&gt;
+Cancel 掉之後會有一組 credential 可以用&lt;br /&gt;
+tomcat/s3cret&lt;/p&gt;
+&lt;p&gt;用這個工具產 war webshell&lt;br /&gt;
+https://github.com/p0dalirius/Tomcat-webshell-application&lt;/p&gt;
+&lt;p&gt;再回到 Manager App 頁面 Deploy 這個 war file&lt;/p&gt;
+&lt;p&gt;直接拿到 system 了，就很矇&lt;br /&gt;
+&lt;img src=&quot;2.png&quot; alt=&quot;img&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;接下來可以用 &lt;code&gt;console.py&lt;/code&gt; 彈 rev-shell&lt;/p&gt;
 </content:encoded></item><item><title>[HTB] Silo Walkthrough</title><link>https://flydragonw.github.io/posts/htb_silo/</link><guid isPermaLink="true">https://flydragonw.github.io/posts/htb_silo/</guid><description>Silo Write-up w/o Metasploit</description><pubDate>Sun, 14 Apr 2024 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;&lt;img src=&quot;https://visitor-badge.laobi.icu/badge?page_id=flydragon.blog.htb_silo&amp;amp;left_color=%232b3645&amp;amp;right_color=%2364a2e8&quot; alt=&quot;visitor badge&quot; /&gt;&lt;/p&gt;
 &lt;h2&gt;前言&lt;/h2&gt;
 &lt;p&gt;這台是 Hack The Box 的 Silo，難度是 Medium&lt;/p&gt;
